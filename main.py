@@ -5,7 +5,7 @@ Writes a single word to /output/entry.txt: the new name for Monday.
 
 import os
 
-WORD = "Dawn"
+WORD = "Forge"
 
 
 def main():

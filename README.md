@@ -8,9 +8,9 @@ Entry for the [One Word for Monday](https://make.fun/bounty/u-jackxyz72-one-word
 
 ## The word
 
-**Dawn**
+**Forge**
 
-One word to stand in for Monday. Dawn is a name people already carry, one short syllable, easy to say and to remember after hearing it once. It fits the first day of the working week: the light coming up, the week starting fresh. And it drops straight into any sentence Monday fits: see you on Dawn, the report is due Dawn, Dawn morning.
+One word to stand in for Monday. Forge is a plain noun, a place where things get made, and it reads as a name rather than a description. It fits the first day of the working week: brisk, hands-on, the day the week gets shaped. And it drops straight into any sentence Monday fits: see you on Forge, the report is due Forge, Forge morning.
 
 ## How it works
 
